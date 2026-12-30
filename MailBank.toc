@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: Mail Bank
+## Notes: Search and withdraw items stored in the mail, across all your characters. /mailbank
+## Version: 1.2.0
+## Category: Mail
+## IconTexture: Interface\Icons\INV_Letter_15
+## OptionalDeps: EllesmereUI
+## SavedVariables: MailBankDB
+## AddonCompartmentFunc: MailBank_OnAddonCompartmentClick
+
+Core.lua
+Withdraw.lua
+Skin.lua
+UI.lua
